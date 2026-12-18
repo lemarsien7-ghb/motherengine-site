@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mother Engine privacy policy</title>
+<meta name="claude:search" content="The privacy policy for the Mother Engine app and website, in plain words: what stays on the phone, what is sent and when, crash reports, pilot sign-ups, choices and deleting data. A simple dark reading page with headings.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a111e;--line:#22324b;--ink:#eef3fa;--muted:#a9b6ca;--teal:#3ee6d2;--gold:#e8c46a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+header{border-bottom:1px solid var(--line);padding:14px max(5vw,18px)}
+header a{color:var(--gold);font:700 19px "Inter Tight",sans-serif;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:clamp(36px,6vw,72px) max(5vw,18px)}
+h1{font:700 clamp(32px,5vw,46px)/1.08 "Inter Tight",sans-serif;margin:0 0 10px}
+h2{font:700 22px/1.2 "Inter Tight",sans-serif;margin:36px 0 10px;color:var(--teal)}
+p,li{color:#d5deeb}
+ul{padding-left:22px}
+li{margin:6px 0}
+a{color:var(--teal)}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.meta{color:var(--muted);font-size:15px}
+footer{border-top:1px solid var(--line);padding:28px max(5vw,18px);color:var(--muted);font-size:15px}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header><a href="index.html">Mother Engine</a></header>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="meta">Pilot version · Last updated December 13, 2026</p>
+
+  <h2>Who we are</h2>
+  <p>Mother Engine is an app made by Seven J. Toto in California. Nora is the app's voice. Questions about this policy: use Send feedback on the app's You page, or <span id="contact">the pilot form on our home page</span>.</p>
+
+  <h2>What stays on your phone</h2>
+  <p>Your Spaces and their photos, what Nora reads in them, your lists and rules, where each Space is (only if you turn that on), what Nora learns about you, and your name and email from the welcome screen.</p>
+
+  <h2>What is sent, and only when you use it</h2>
+  <ul>
+    <li>Your question, the photos from a scan, or the camera frame you ask about go to Google's Gemini AI (through Firebase) to be read and answered.</li>
+    <li>Harder questions can go to Anthropic's Claude through Mother Engine's own server on Google Cloud.</li>
+    <li>Nora's spoken replies (her words, not yours) are made into speech by Google Cloud through that server. Turn off Human voice to use the phone's offline voice.</li>
+    <li>Weather uses Google Weather with the place's coordinates; U.S. alerts come from the National Weather Service. News, sports, prices and places use Google Search with your question.</li>
+    <li>Store spotting, if you turn it on, sends your position to OpenStreetMap while a shopping list is approved.</li>
+  </ul>
+  <p>Mother Engine's server does not keep your words or photos; it records only timings and counts. The app uses the camera, microphone or location only while you're using them.</p>
+
+  <h2>Crash reports</h2>
+  <p>If the app crashes, a report of what broke, your phone model and the app version goes to Google Firebase Crashlytics. It contains no conversations, photos, names or emails.</p>
+
+  <h2>Feedback</h2>
+  <p>Only what you choose to send from your own email app.</p>
+
+  <h2>Pilot sign-ups on this website</h2>
+  <p>If you join the pilot here, your name, email, where you'd use it, city, phone type and note go to our form provider and to us. We use them only to contact you about the pilot, and we delete them when you ask. This website uses no cookies, analytics or ads.</p>
+
+  <h2>What we never do</h2>
+  <p>We never sell your data, and there are no ads. Nora never buys, sends or books anything without you tapping to confirm.</p>
+
+  <h2>Your choices</h2>
+  <p>Switch each part off on the app's You page, or delete everything on your phone with You → Privacy → Delete everything. Backups (You → Privacy) are files you save where you choose; Nora doesn't send them anywhere. To remove a pilot sign-up, contact us.</p>
+
+  <h2>Children</h2>
+  <p>Mother Engine is not for children under 13.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the app will show the new version and this page will be updated.</p>
+</main>
+<footer>© 2026 Mother Engine · <a href="index.html">Home</a></footer>
+<script>
+{
+  const contactEmail = "hello@motherengine.app"; // same email as on the home page
+  if (contactEmail) document.getElementById("contact").textContent = "email " + contactEmail;
+}
+</script>
+</body>
+</html>
