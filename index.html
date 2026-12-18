@@ -572,7 +572,7 @@ footer a{color:var(--muted)}
     formLink: "https://forms.gle/st1vsiSU5wvpTymv9",
     formEndpoint: "",
     contactEmail: "hello@motherengine.app",
-    facebook: ""
+    facebook: "https://www.facebook.com/MotherEngineApp"
   };
 
   const mailLink = () => {
@@ -588,7 +588,7 @@ footer a{color:var(--muted)}
     const fb = document.getElementById("fb");
     fb.append(" · ");
     const a = document.createElement("a");
-    a.href = CONFIG.facebook; a.textContent = "Facebook";
+    a.href = CONFIG.facebook; a.textContent = "Facebook"; a.target = "_blank"; a.rel = "noopener";
     fb.append(a);
   }
 
