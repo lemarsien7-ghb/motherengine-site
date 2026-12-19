@@ -34,7 +34,7 @@ img{max-width:100%;display:block}
 .btn.ghost{color:var(--teal);background:transparent}
 .btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .phone{border-radius:clamp(22px,3vw,32px);border:clamp(6px,.8vw,8px) solid #1b2536;background:#1b2536;box-shadow:0 30px 60px rgba(0,0,0,.45),0 0 0 1px #2d3a50;overflow:hidden;margin:0}
-.phone img{width:100%;height:auto;aspect-ratio:9/19.5;object-fit:cover;object-position:top}
+.phone img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;object-position:top}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -59,6 +59,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;color:#06231f}
     </a>
     <nav>
       <a class="nl" href="#how">How it helps</a>
+      <a class="nl" href="#see">Screens</a>
       <a class="nl" href="#where">Where</a>
       <a class="nl" href="#faq">FAQ</a>
       <a class="btn main" href="#pilot">Join the pilot</a>
@@ -269,83 +270,118 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;color:#06231f}
 
 <style>
 #how{background:var(--band)}
-.steps{--g:clamp(16px,2.4vw,32px);list-style:none;margin:64px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--g);position:relative}
-.steps::before{content:"";position:absolute;left:26px;right:calc((100% - 4 * var(--g)) / 5 - 27px);top:26px;height:2px;background:linear-gradient(90deg,var(--teal),var(--gold))}
-.steps li{position:relative}
-.steps .n{position:relative;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--band);border:2px solid var(--teal);color:var(--teal);font-family:"Inter Tight",sans-serif;font-weight:700;font-size:19px}
-.steps li:nth-child(4) .n,.steps li:nth-child(5) .n{border-color:var(--gold);color:var(--gold)}
-.steps h3{font-size:24px;margin:22px 0 8px}
+.steps{list-style:none;margin:60px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(18px,2.4vw,32px)}
+.steps li{border-top:2px solid var(--teal);padding-top:20px}
+.steps li:nth-child(n+4){border-color:var(--gold)}
+.steps .n{display:block;font-size:13px;font-weight:600;letter-spacing:.16em;color:var(--teal)}
+.steps li:nth-child(n+4) .n{color:var(--gold)}
+.steps h3{font-size:24px;margin:10px 0 8px}
 .steps p{color:var(--soft);font-size:16px}
 .steps small{display:block;margin-top:12px;font-size:13px;color:var(--muted)}
-@media(max-width:900px){
-  .steps{grid-template-columns:minmax(0,1fr);gap:30px;margin-top:48px}
-  .steps::before{display:none}
-  .steps li{display:grid;grid-template-columns:54px minmax(0,1fr);column-gap:20px}
-  .steps li:not(:last-child)::after{content:"";position:absolute;left:26px;top:54px;bottom:-30px;width:2px;background:var(--teal)}
-  .steps li:nth-child(3)::after{background:linear-gradient(180deg,var(--teal),var(--gold))}
-  .steps li:nth-child(4)::after{background:var(--gold)}
-  .steps .n{grid-row:1/3}
-  .steps h3{margin:12px 0 6px}
-}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr);gap:30px;margin-top:44px}.steps li{padding-top:16px}}
 </style>
 <section class="band" id="how">
   <div class="wrap">
     <p class="kicker">How it helps</p>
     <h2>From the moment you walk in to the moment it's done.</h2>
     <ol class="steps">
-      <li><span class="n">1</span><div><h3>Find</h3><p>Ask where something is. Nora answers from what she's seen.</p><small>Ask Nora · Live View</small></div></li>
-      <li><span class="n">2</span><div><h3>Orient</h3><p>Walk in and know what's there, what's missing and what changed.</p><small>Spaces scan</small></div></li>
-      <li><span class="n">3</span><div><h3>Decide</h3><p>She weighs what she sees against your goal and lays out the steps.</p><small>Goals · checklists</small></div></li>
-      <li><span class="n">4</span><div><h3>Do</h3><p>Step-by-step help while your hands stay on the work.</p><small>Turnovers · Measure · "Hey Nora"</small></div></li>
-      <li><span class="n">5</span><div><h3>Confirm</h3><p>A photo for every item before you leave. Not sure? She says so.</p><small>Receipts</small></div></li>
+      <li><span class="n">01</span><h3>Find</h3><p>Ask where something is. Nora answers from what she's seen.</p><small>Ask Nora · Live View</small></li>
+      <li><span class="n">02</span><h3>Orient</h3><p>Walk in and know what's there, what's missing and what changed.</p><small>Spaces scan</small></li>
+      <li><span class="n">03</span><h3>Decide</h3><p>She weighs what she sees against your goal and lays out the steps.</p><small>Goals · checklists</small></li>
+      <li><span class="n">04</span><h3>Do</h3><p>Step-by-step help while your hands stay on the work.</p><small>Turnovers · Measure · "Hey Nora"</small></li>
+      <li><span class="n">05</span><h3>Confirm</h3><p>A photo for every item before you leave. Not sure? She says so.</p><small>Receipts</small></li>
     </ol>
   </div>
 </section>
 
 <style>
-.reel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.6vw,36px);margin-top:56px}
+#see .tabs{display:none;gap:6px;padding:6px;margin-top:40px;border-radius:999px;background:#0b1424;border:1px solid var(--line)}
+.js #see .tabs{display:inline-flex}
+#see .tabs button{min-height:46px;padding:0 22px;border-radius:999px;border:0;background:transparent;color:var(--soft);font:600 15px/1 Inter,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+#see .tabs button:hover{color:var(--ink)}
+#see .tabs button[aria-selected="true"]{background:var(--teal);color:#06231f}
+.panel{margin-top:30px}
+.panel+.panel{margin-top:56px}
+.js .panel+.panel{margin-top:30px}
+.panel .ptitle{font-size:22px;margin-bottom:8px}
+.js .panel .ptitle{display:none}
+.panel .say{color:var(--soft);max-width:40em}
+.reel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin-top:36px;max-width:980px}
 .reel figure{margin:0}
 .reel h3{font-size:19px;margin:20px 0 4px}
 .reel p{color:var(--muted);font-size:15px}
-.reelnav{display:none;gap:10px;margin-top:20px}
-.reelnav button{min-width:48px;min-height:48px;border-radius:999px;border:2px solid var(--teal);background:transparent;color:var(--teal);font-size:20px;cursor:pointer}
+.hint{display:none;margin-top:6px;font-size:14px;color:var(--muted)}
 @media(max-width:900px){
-  .reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;-webkit-overflow-scrolling:touch}
-  .reel>div{flex:0 0 min(74vw,290px);scroll-snap-align:start}
-  .reelnav{display:flex}
+  .reel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .reel::-webkit-scrollbar{display:none}
+  .reel>div{flex:0 0 min(72vw,300px);scroll-snap-align:start}
+  .hint{display:block}
 }
+@media(max-width:560px){.js #see .tabs{display:flex;width:100%}#see .tabs button{flex:1;padding:0 6px;font-size:14px}}
 </style>
 <section class="band" id="see">
   <div class="wrap">
     <p class="kicker">Real screens</p>
-    <h2>One real room, start to finish.</h2>
-    <p class="lead">From a December test in a home bathroom. Two things were taken out on purpose.</p>
-    <div class="reel" id="reel">
-      <div><figure class="phone"><img src="img/scan.jpg" alt="Guided scan with dots for what is left to see" loading="lazy" width="720" height="1477"></figure>
-        <h3>Walk it</h3><p>Dots show what's left to see.</p></div>
-      <div><figure class="phone"><img src="img/receipt-bath.jpg" alt="Receipt showing Febreze and razor gone, and two things Nora couldn't check" loading="lazy" width="720" height="1559"></figure>
-        <h3>See what changed</h3><p>Today's photo beside the usual one.</p></div>
-      <div><figure class="phone"><img src="img/refill.jpg" alt="Space page: two things need you, with a refill list waiting for approval" loading="lazy" width="720" height="1560"></figure>
-        <h3>Act on it</h3><p>A refill list that waits for your OK.</p></div>
-      <div><figure class="phone"><img src="img/nora.jpg" alt="Nora explaining what she can do, while speaking" loading="lazy" width="720" height="1560"></figure>
-        <h3>Ask Nora</h3><p>Talk or type. She answers out loud.</p></div>
+    <h2>See it work.</h2>
+    <p class="lead">Straight from the app, tested in a real home in December. Pick one:</p>
+    <div class="tabs" role="tablist" aria-label="Real screens">
+      <button type="button" role="tab" id="t-ask" aria-controls="p-ask" aria-selected="true">Ask Nora</button>
+      <button type="button" role="tab" id="t-check" aria-controls="p-check" aria-selected="false" tabindex="-1">Check a room</button>
+      <button type="button" role="tab" id="t-measure" aria-controls="p-measure" aria-selected="false" tabindex="-1">Measure</button>
     </div>
-    <div class="reelnav"><button type="button" id="prev" aria-label="Previous screen">‹</button><button type="button" id="next" aria-label="Next screen">›</button></div>
+    <div class="panel" role="tabpanel" id="p-ask" aria-labelledby="t-ask">
+      <h3 class="ptitle">Ask Nora</h3>
+      <p class="say">Point your camera and talk. Nora answers from what she sees, and asks when she can’t see enough.</p>
+      <div class="reel" tabindex="0" aria-label="Ask Nora screens">
+        <div><figure class="phone"><img src="img/ask-see.jpg" alt="Live View: asked what it sees, Nora describes a printer on a counter with a box stacked on it and a bag beside it" loading="lazy" width="720" height="1280"></figure>
+          <h3>“What do you see?”</h3><p>She names what’s in front of you.</p></div>
+        <div><figure class="phone"><img src="img/ask-organize.jpg" alt="Nora explains how to organize the table, starting with the box stacked on the printer" loading="lazy" width="720" height="1280"></figure>
+          <h3>“How should I organize this?”</h3><p>Steps for this space, in order.</p></div>
+        <div><figure class="phone"><img src="img/ask-honest.jpg" alt="Nora says she couldn’t see the cords or outlets and asks whether both printers are used" loading="lazy" width="720" height="1280"></figure>
+          <h3>Not sure? She asks.</h3><p>She says what she couldn’t see.</p></div>
+      </div>
+      <p class="hint">Swipe for more →</p>
+    </div>
+    <div class="panel" role="tabpanel" id="p-check" aria-labelledby="t-check">
+      <h3 class="ptitle">Check a room</h3>
+      <p class="say">Walk a room once. Next time, see what’s missing, moved or back, with a photo for each. Here, two things were taken out on purpose.</p>
+      <div class="reel" tabindex="0" aria-label="Room check screens">
+        <div><figure class="phone"><img src="img/check-walk.jpg" alt="Guided scan with dots for what is left to see" loading="lazy" width="720" height="1280"></figure>
+          <h3>Walk it once</h3><p>Dots show what’s left to see.</p></div>
+        <div><figure class="phone"><img src="img/check-changed.jpg" alt="Receipt showing the Febreze and razor gone, and two things Nora couldn’t check" loading="lazy" width="720" height="1280"></figure>
+          <h3>See what changed</h3><p>Today’s photo beside the usual one.</p></div>
+        <div><figure class="phone"><img src="img/check-act.jpg" alt="Space page: two things need you, with a refill list waiting for approval" loading="lazy" width="720" height="1280"></figure>
+          <h3>Act on it</h3><p>A refill list that waits for your OK.</p></div>
+      </div>
+      <p class="hint">Swipe for more →</p>
+    </div>
+    <div class="panel" role="tabpanel" id="p-measure" aria-labelledby="t-measure">
+      <h3 class="ptitle">Measure a room</h3>
+      <p class="say">Walk the room and tell Nora each wall, door and window. She draws the plan and the 3D model, ready to share as a PDF or CAD files.</p>
+      <div class="reel" tabindex="0" aria-label="Measure screens">
+        <div><figure class="phone"><img src="img/measure-plan.jpg" alt="Room plan of a 12 by 12 foot back room with a door and a window" loading="lazy" width="720" height="1280"></figure>
+          <h3>The plan</h3><p>Every wall, door and window, with sizes.</p></div>
+        <div><figure class="phone"><img src="img/measure-3d.jpg" alt="3D model of the same room, with walls, floor, window and door" loading="lazy" width="720" height="1280"></figure>
+          <h3>The 3D model</h3><p>Turn it, zoom in, show a client.</p></div>
+        <div><figure class="phone"><img src="img/measure-look.jpg" alt="Look options: wall paint, floor and lighting choices for the room" loading="lazy" width="720" height="1280"></figure>
+          <h3>Try the look</h3><p>Paint, floors and light, saved as options.</p></div>
+      </div>
+      <p class="hint">Swipe for more →</p>
+    </div>
   </div>
 </section>
 
 <style>
 #where{background:var(--band)}
-.places{margin-top:52px;display:grid;gap:26px}
-.places .row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:start;padding-top:26px;border-top:1px solid var(--line)}
-.places .row:first-child{border-top:0;padding-top:0}
-.places small{display:inline-block;justify-self:start;font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px;color:#06231f;background:var(--teal)}
-.places .nx small{background:var(--gold);color:#2a1f05}
-.places .lt small{background:#26364f;color:var(--soft)}
-.chipsrow{display:flex;flex-wrap:wrap;gap:10px}
-.chipsrow span{padding:8px 16px;border-radius:999px;border:1px solid #2a3f5c;color:var(--ink);font-size:15px;background:rgba(17,29,49,.6)}
-.places .lt .chipsrow span{color:var(--soft)}
-@media(max-width:640px){.places .row{grid-template-columns:minmax(0,1fr);gap:12px}}
+.places{margin-top:52px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.places h3{font:600 13px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);padding-top:18px;border-top:3px solid currentColor;margin-bottom:12px}
+.places .nx h3{color:var(--gold)}
+.places .lt h3{color:var(--muted)}
+.places ul{list-style:none;margin:0;padding:0}
+.places li{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;font-size:20px;line-height:1.3;padding:7px 0;color:var(--ink)}
+.places .nx li{color:var(--soft)}
+.places .lt li{color:var(--muted)}
+@media(max-width:760px){.places{grid-template-columns:minmax(0,1fr);gap:34px}.places li{font-size:19px;padding:5px 0}}
 </style>
 <section class="band" id="where">
   <div class="wrap">
@@ -353,9 +389,9 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;color:#06231f}
     <h2>One engine. Many places.</h2>
     <p class="lead">Anywhere people need to know what's there, what changed and what's next.</p>
     <div class="places">
-      <div class="row"><small>Today</small><div class="chipsrow"><span>Homes</span><span>Rentals &amp; Airbnbs</span><span>Cleaning crews</span><span>Gyms &amp; studios</span><span>Design &amp; remodeling</span></div></div>
-      <div class="row nx"><small>Next</small><div class="chipsrow"><span>Stores &amp; warehouses</span><span>Clinics &amp; hospitals</span><span>Offices &amp; classrooms</span></div></div>
-      <div class="row lt"><small>Later</small><div class="chipsrow"><span>Mounted cameras</span><span>Smart glasses</span><span>Robots</span></div></div>
+      <div><h3>Today</h3><ul><li>Homes</li><li>Rentals &amp; Airbnbs</li><li>Cleaning crews</li><li>Gyms &amp; studios</li><li>Design &amp; remodeling</li></ul></div>
+      <div class="nx"><h3>Next</h3><ul><li>Stores &amp; warehouses</li><li>Clinics &amp; hospitals</li><li>Offices &amp; classrooms</li></ul></div>
+      <div class="lt"><h3>Later</h3><ul><li>Mounted cameras</li><li>Smart glasses</li><li>Robots</li></ul></div>
     </div>
   </div>
 </section>
@@ -475,18 +511,30 @@ footer a{color:var(--muted)}
   if (CONFIG.formLink.startsWith("https://")) { join.href = CONFIG.formLink; }
   else { join.href = CONFIG.contactEmail ? "mailto:" + CONFIG.contactEmail : "#"; join.removeAttribute("target"); }
 
-  const reel = document.getElementById("reel");
-  const step = (dir) => {
-    const card = reel.querySelector("div");
-    reel.scrollBy({ left: dir * (card ? card.getBoundingClientRect().width + 18 : 300), behavior: "smooth" });
+  // Real screens: tabs (without JavaScript every panel simply shows, one after another).
+  document.documentElement.classList.add("js");
+  const tabs = [...document.querySelectorAll('#see [role="tab"]')];
+  const show = (tab, focus) => {
+    tabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
+    const reel = document.getElementById(tab.getAttribute("aria-controls")).querySelector(".reel");
+    if (reel) reel.scrollLeft = 0;
+    if (focus) tab.focus();
   };
-  document.getElementById("prev").addEventListener("click", () => step(-1));
-  document.getElementById("next").addEventListener("click", () => step(1));
-  reel.addEventListener("keydown", (e) => {
-    if (e.key === "ArrowRight") step(1);
-    if (e.key === "ArrowLeft") step(-1);
+  tabs.forEach((t, k) => {
+    t.addEventListener("click", () => show(t));
+    t.addEventListener("keydown", (e) => {
+      const n = { ArrowRight: k + 1, ArrowLeft: k - 1, Home: 0, End: tabs.length - 1 }[e.key];
+      if (n === undefined) return;
+      e.preventDefault();
+      show(tabs[(n + tabs.length) % tabs.length], true);
+    });
   });
-  reel.tabIndex = 0;
+  if (tabs.length) show(tabs[0]);
 }
 </script>
 </body>
